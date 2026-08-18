@@ -1,1 +1,7 @@
 **Roteadores**
+
+**ER7212PC**
+
+[ER7212PC | Roteador, Switch PoE, e Controladora Omada - Tudo em 1 só equipamento!](https://www.youtube.com/watch?v=Mab3LDOShPc) <br>
+[TP-Link Router ER7212PC (3 em 1) Switch PoE, Router Multi-Wan VPN e Omada integrado](https://www.youtube.com/watch?v=0vKR70f-Oro) <br>
+[Configuração load balance para somar 2 links de internet e compartilhar com antena cpe intelbras](https://www.youtube.com/watch?v=ITWSCG2Sidw) <br>
