@@ -12,7 +12,3 @@
 [TL-SG108E Switch Gerenciável TP-Link](https://www.youtube.com/watch?v=3Bq8_10zSeY) <br>
 [How To Set Up A TP-Link TL-SG108E Smart Switch With A Synology Router (Full VLAN Guide)](https://www.youtube.com/watch?v=qZwzhMvJurM) - [[BASE]] <br>
 
-**ER7212PC**
-
-[ER7212PC | Roteador, Switch PoE, e Controladora Omada - Tudo em 1 só equipamento!](https://www.youtube.com/watch?v=Mab3LDOShPc) <br>
-[TP-Link Router ER7212PC (3 em 1) Switch PoE, Router Multi-Wan VPN e Omada integrado](https://www.youtube.com/watch?v=0vKR70f-Oro) <br>
