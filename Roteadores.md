@@ -8,3 +8,4 @@
 [TP LINK OMADA ER605 LOAD BALANCE , MINHA OPINIÃO SOBRE ESSE APARELHO](https://www.youtube.com/watch?v=gP6kW0MzxRE) <br>
 [tl-r470t+ - Load Balancer - Não compre sem assistir este vídeo! Duas dicas importantes! DICARJ.com](https://www.youtube.com/watch?v=sGZIhhc_h5I) <br>
 [série de vídeos  ER605 da Tp Link](https://www.youtube.com/watch?v=pPV95WXjxgs&list=PLdLGlmse8x7GZEnL1Gq9Etk-_WRc7eFLZ) - [[BASE]] <br>
+
